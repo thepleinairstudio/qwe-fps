@@ -1,0 +1,10 @@
+src/
+tools/
+_original/
+_backups/
+build.py
+DEV.md
+*.src
+*.zip
+*.bak
+preview/
